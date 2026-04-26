@@ -1,0 +1,32 @@
+{
+  "name": "Grow Hair Co",
+  "tagline": "Nurturing Your Hair, Cultivating Your Confidence, St. Louis Style",
+  "about": "At Grow Hair Co, nestled right here in the vibrant heart of Saint Louis, we believe great hair starts with healthy roots and a warm, welcoming space. We're more than just a salon; we're where friends gather and styles truly flourish. Our dedicated team specializes in crafting personalized looks that make you feel fantastic, whether it's a fresh cut, vibrant color, or nourishing treatments. We're passionate about helping you grow your confidence, one beautiful strand at a time.",
+  "services": [
+    {
+      "name": "Haircuts & Styling",
+      "description": "From precision cuts to contemporary styles, our skilled stylists are here to create a look that perfectly complements your features and lifestyle. We ensure you leave feeling refreshed and confident."
+    },
+    {
+      "name": "Custom Color Services",
+      "description": "Transform your look with a personalized color treatment, from subtle highlights and balayage to bold, all-over hues. We use high-quality products to ensure vibrant, lasting results."
+    },
+    {
+      "name": "Hair Growth Treatments",
+      "description": "Discover specialized treatments designed to nourish your scalp and promote healthy hair growth. Our experts can help revitalize your hair, leaving it stronger, thicker, and full of life."
+    }
+  ],
+  "phone": "+13149160493",
+  "address": "1920 Park Avenue, Saint Louis, MO, 63104",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63104",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#2dd943",
+    "accent": "#bc2108"
+  },
+  "recommended_domain": "growhairsaintlouis.us",
+  "template": "bold"
+}
